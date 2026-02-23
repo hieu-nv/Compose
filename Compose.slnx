@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Compose.csproj" Type="C#" />
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Release" />
+    <Platform Name="Any CPU" Default="true" />
+  </Configurations>
+</Solution>
