@@ -48,6 +48,9 @@ class Program
 {
     public static void Main(string[] args)
     {
+        var compose = (IEnumerable<F<int>> funcs, G<int, string> toString) =>
+            funcs.Aggregate((a, b) => a | b) | toString;
+
         IEnumerable<F<int>> funcs = [new(x => x * 2), new(x => x + 3), new(x => x * x)];
 
         G<int, string> toString = new(x => x.ToString());

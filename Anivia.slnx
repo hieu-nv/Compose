@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="Compose.csproj" Type="C#" />
+  <Project Path="Anivia.Compose/Anivia.Compose.csproj" Type="C#" />
   <Configurations>
     <BuildType Name="Debug" />
     <BuildType Name="Release" />
